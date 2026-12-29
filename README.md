@@ -1,10 +1,16 @@
 # atlas-077-picox7
 
-Yamaha DX7 simulation (Pico hardware + VST3 target)
+**Tine stack** · Play FM electric piano or load DX7 voices.
+
+![Atlas 077 Tine stack CLAP editor with Tine, Hammer, Ratio and Wood controls](docs/screenshot.png)
+
+[More in Keys and strings](https://github.com/offlineartisan/gedk-atlas#keys-and-strings) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [SloeComputers/picoX7](https://github.com/SloeComputers/picoX7) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Yamaha DX7 simulation (Pico hardware + VST3 target)
 
 ## Download (Linux & macOS CLAP)
 
